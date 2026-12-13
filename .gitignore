@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Generated data and model artifacts
+data/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+
+# Keep curated figures and documented result summaries tracked.
