@@ -111,6 +111,10 @@ The model was also evaluated against simpler prediction approaches:
 
 These comparisons provide context for evaluating whether the learned model offers value beyond simpler network-structure and expression-based approaches.
 
+The following figure compares IGEGRNS against three baseline methods using AUROC and AUPRC.
+
+![IGEGRNS baseline performance comparison](figures/baseline_comparison.png)
+
 ## Key Findings
 
 - The model achieved an AUROC of approximately 0.90 in the primary edge-held-out evaluation.
