@@ -90,6 +90,11 @@ Primary hHEP edge-held-out evaluation, using balanced negative sampling:
 
 The results demonstrate stronger performance when predicting held-out edges than when generalizing to entirely unseen transcription factors.
 
+IGEGRNS performance varies depending on the type of unseen regulatory interaction being predicted. Performance is strongest under edge-held-out evaluation and decreases when generalizing to unseen transcription factors.
+
+![IGEGRNS generalization performance](figures/generalization_comparison.png)
+
+
 ### Multi-Seed Evaluation
 
 Aggregate results across three random seeds:
