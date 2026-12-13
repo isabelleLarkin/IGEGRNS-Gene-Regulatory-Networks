@@ -154,6 +154,8 @@ IGEGRNS-Gene-Regulatory-Networks/
 │   └── original_assignment_reference.ipynb
 │
 ├── figures/
+│   ├── baseline_comparison.png
+│   ├── generalization_comparison.png
 │
 ├── results/
 │   └── results_summary.md
